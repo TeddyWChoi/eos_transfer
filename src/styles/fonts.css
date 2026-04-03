@@ -1,0 +1,18 @@
+@font-face {
+  font-family: 'Heir of Light OTF';
+  src: url('../assets/fonts/HeirofLightOTFRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heir of Light OTF';
+  src: url('../assets/fonts/HeirofLightOTFBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Pretendard - High-quality standard Korean web font */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
